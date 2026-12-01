@@ -1,0 +1,1 @@
+import{Pr as e,Xt as t}from"./_router-chunk-CwyfOir_.js";var n=class n{static ɵfac=function(e){return new(e||n)};static ɵmod=t({type:n});static ɵinj=e({})},r=class n{static ɵfac=function(e){return new(e||n)};static ɵmod=t({type:n});static ɵinj=e({})};export{n,r as t};

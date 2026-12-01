@@ -1,0 +1,1 @@
+import{Pr as e,Xt as t}from"./_router-chunk-CwyfOir_.js";import{U as n}from"./ng-doc-ui-kit-services-overlay-CkNDvbqu.js";import{r}from"./_structural-styles-chunk-BmULj9fW.js";var i=(()=>{class i{static ɵfac=function(e){return new(e||i)};static ɵmod=t({type:i,imports:[r],exports:[r,n]});static ɵinj=e({imports:[n]})}return i})();export{i as t};
