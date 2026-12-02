@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-DReXSDOS.js";import{t}from"./heatmap-earthquakes-example.component-a-m4yP56.js";var n={component:t,descriptionHtml:`<p>This example parses a KML file and renders the features as a
+<a href="components/layers/heatmap-layer">Heatmap</a> layer.</p>`,sources:e.WolHeatmapEarthquakesExampleComponent??[]};export{n as default};

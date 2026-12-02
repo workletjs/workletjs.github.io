@@ -1,0 +1,2 @@
+import{n as e,t}from"./double-click-drag-zoom-example.component-DCEMM0Fo.js";var n={component:t,descriptionHtml:`<p>A single interaction to zoom in/out by double clicking and dragging. On the second click, hold the
+mouse left button down and drag up or down to zoom in or out. Works also with touch devices.</p>`,sources:e.WolDoubleClickDragZoomExampleComponent??[]};export{n as default};

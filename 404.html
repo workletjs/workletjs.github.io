@@ -1,64 +1,48 @@
 <!doctype html>
 <html lang="en">
-  <head><script data-ng-doc-theme-restore>// Restores the reader's theme before the application starts. An empty stored id is the light
-// theme: it removes a `data-theme` that index.html sets by default.
-const themeId = localStorage.getItem('ng-doc-theme-id');
-
-if (themeId !== null) {
-  const documentElement = document.documentElement;
-
-  if (themeId) {
-    documentElement.setAttribute('data-theme', themeId);
-  } else {
-    documentElement.removeAttribute('data-theme');
-  }
-}
-</script>
+  <head>
     <meta charset="utf-8" />
-    <title>Workletjs - Angular Map Component Library</title>
-    <meta
-      name="description"
-      content="A modern map component library built with Angular and OpenLayers."
-    />
-    <meta
-      name="keywords"
-      content="Angular, OpenLayers, Maps, GIS, Components, Library, Workletjs, ngx-openlayers"
-    />
-    <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="author" href="https://github.com/Jonnytoshen" />
-    <link href="favicons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
-    <link href="favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-    <link href="favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
-    <link href="favicons/site.webmanifest" rel="manifest" />
-    <link href="favicons/favicon.ico" rel="shortcut icon" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-W_sHQByL.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-C0FnF6B9.js">
-    <link rel="modulepreload" crossorigin href="/assets/_router-chunk-CDOpk8UU.js">
-    <link rel="modulepreload" crossorigin href="/assets/rxjs-interop-zVFa1WnK.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc-ui-kit-services-overlay-DDd4CK00.js">
-    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BZ1Pz5am.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc-app-processors-page-processor-B89z6KwN.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc-app-providers-type-control-Cp3Nl3Fs.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-BuMeDbww.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-DBpMPs7V.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-Sk2Pl6It.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-dUUj2Niz.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-CDuQlJi2.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-ByMSGBz8.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-BSdwF3wI.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-DYii-RXN.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-DeL_Bmvm.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-Nsp47Txr.js">
-    <link rel="modulepreload" crossorigin href="/assets/ng-doc.category-B_W7VBSc.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BgqeRIGE.css">
+    <title>Workletjs</title>
   </head>
   <body>
-    <wol-docs-root></wol-docs-root>
+    <main id="missing-page" hidden>
+      <h1>Page not found</h1>
+      <a href="/">Go to Workletjs</a>
+    </main>
+    <noscript><a href="/">Go to Workletjs</a></noscript>
+    <script type="module">
+      async function loadBuild() {
+        const prefix = location.pathname.split('/')[1];
+        const versionTag =
+          /^v(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)(?:-[\da-zA-Z-]+(?:\.[\da-zA-Z-]+)*)?(?:\+[\da-zA-Z-]+(?:\.[\da-zA-Z-]+)*)?$/;
+        const base = prefix === 'preview' || versionTag.test(prefix) ? '/' + prefix + '/' : '/';
+        const indexUrl = new URL(base + 'index.html', location.origin);
+        const response = await fetch(indexUrl, { mode: 'same-origin', redirect: 'error' });
+        if (!response.ok) return false;
+
+        const index = new DOMParser().parseFromString(await response.text(), 'text/html');
+        if (index.querySelector('base')?.getAttribute('href') !== base) return false;
+
+        // Keep the requested URL so Angular starts on the original route.
+        const scripts = [...index.scripts];
+        document.head.replaceChildren(...index.head.childNodes);
+        document.body.replaceChildren(...index.body.childNodes);
+        for (const source of scripts) {
+          const script = document.createElement('script');
+          script.async = false;
+          for (const { name, value } of source.attributes) script.setAttribute(name, value);
+          script.textContent = source.textContent;
+          source.replaceWith(script);
+        }
+        return true;
+      }
+
+      const missingPage = document.getElementById('missing-page');
+      if (!(await loadBuild().catch(() => false))) {
+        missingPage.hidden = false;
+        document.body.append(missingPage);
+      }
+    </script>
   </body>
 </html>

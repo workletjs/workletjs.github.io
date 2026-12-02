@@ -1,0 +1,3 @@
+import{t as e}from"./demo-assets-DReXSDOS.js";import{t}from"./heatmap-trajectories-example.component-D_WGMVUV.js";var n={component:t,descriptionHtml:`<p>This example shows linear geometries rendered using a <a href="components/layers/heatmap-layer">Heatmap</a>
+layer. Data is AIS maritime traffic around Gothenburg transformed into GeoJSON, taken from
+<a href="https://movingpandas.github.io/movingpandas-website/2-analysis-examples/ship-data.html">this example</a>.</p>`,sources:e.WolHeatmapTrajectoriesExampleComponent??[]};export{n as default};

@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-CJM3h0ku.js";import{t}from"./image-tile-xyz-example.component-B0YsY_ta.js";var n={component:t,descriptionHtml:`<p>The ImageTile source is used for tile data that is accessed through URLs that include a zoom level
+and tile grid x/y coordinates.</p>`,sources:e.WolImageTileXYZExampleComponent??[]};export{n as default};

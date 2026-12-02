@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-RvcMkqAR.js";import{t}from"./data-tiles-example.component-BJNUfVre.js";var n={component:t,descriptionHtml:`<p>This example generates RGBA tile data from scratch.</p>`,sources:e.WolDataTilesExampleComponent??[]};export{n as default};

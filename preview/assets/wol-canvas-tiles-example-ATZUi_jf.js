@@ -1,0 +1,2 @@
+import{n as e,t}from"./canvas-tiles-example.component-BLrEU5Dy.js";var n={component:t,descriptionHtml:`<p>The black grid tiles are generated on the client with an HTML5 canvas. The displayed tile
+coordinates are the XYZ tile coordinates.</p>`,sources:e.WolCanvasTilesExampleComponent??[]};export{n as default};

@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-CY8Ilp8Y.js";import{t}from"./simple-map-example.component-U_L47vWe.js";var n={component:t,descriptionHtml:`<p>A simple map with an OSM source.</p>`,sources:e.WolSimpleMapExampleComponent??[]};export{n as default};

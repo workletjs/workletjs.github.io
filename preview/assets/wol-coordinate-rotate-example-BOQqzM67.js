@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-DI64Crxp.js";import{t}from"./coordinate-rotate-example.component-DbvRUn_0.js";var n={component:t,descriptionHtml:`<p>Rotate <code>coordinate</code> by <code>angle</code>. <code>coordinate</code> is modified in place and returned by the function.</p>`,sources:e.WolCoordinateRotateExampleComponent??[]};export{n as default};

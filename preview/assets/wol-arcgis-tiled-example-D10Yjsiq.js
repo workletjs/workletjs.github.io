@@ -1,0 +1,3 @@
+import{n as e,t}from"./arcgis-tiled-example.component-DruIzc_R.js";var n={component:t,descriptionHtml:`<p>This example shows how to use an ArcGIS REST MapService as tiles. This source type supports Map and
+Image Services. For cached ArcGIS services, better performance is available by using
+<a href="components/sources/xyz">XYZ</a> source component instead.</p>`,sources:e.WolArcGISTiledExampleComponent??[]};export{n as default};

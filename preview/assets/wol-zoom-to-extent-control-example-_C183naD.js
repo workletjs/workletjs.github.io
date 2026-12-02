@@ -1,0 +1,1 @@
+import{n as e,t}from"./zoom-to-extent-control-example.component-S6L_MCAn.js";var n={component:t,descriptionHtml:`<p>This example demonstrates how to use the <code>ZoomToExtent</code> Control component.</p>`,sources:e.WolZoomToExtentControlExampleComponent??[]};export{n as default};

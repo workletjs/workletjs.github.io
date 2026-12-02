@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-DI64Crxp.js";import{t}from"./coordinate-to-string-xy-example.component-BAQOWwIk.js";var n={component:t,descriptionHtml:`<p>Format a coordinate as a comma delimited string.</p>`,sources:e.WolCoordinateToStringXYExampleComponent??[]};export{n as default};

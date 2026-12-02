@@ -1,0 +1,2 @@
+import{n as e,t}from"./ogc-map-source-example.component-D-P17_ck.js";var n={component:t,descriptionHtml:`<p>The <a href="https://ogcapi.ogc.org/maps/">OGC API – Maps</a> specification describes how a service can provide
+maps.</p>`,sources:e.WolOGCMapSourceExampleComponent??[]};export{n as default};

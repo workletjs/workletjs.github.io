@@ -1,0 +1,3 @@
+import{r as e}from"./snap-C2T0XsNM.js";import{t}from"./snap-custom-segmenter-example.component-BvdzHX_x.js";var n={component:t,descriptionHtml:`<p>The <a href="components/interactions/snap">Snap</a> interaction component can be configured with a custom
+segmenter for each geometry type. In this example, a custom <code>LineString</code> segmenter adds snapping to
+the midpoint of each segment.</p>`,sources:e.WolSnapCustomSegmenterExampleComponent??[]};export{n as default};

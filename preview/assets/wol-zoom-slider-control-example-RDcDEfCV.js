@@ -1,0 +1,1 @@
+import{n as e,t}from"./zoom-silder-control-example.component-BLq685qN.js";var n={component:t,descriptionHtml:`<p>This example shows how to add a zoom slider to a map and how to customize it.</p>`,sources:e.WolZoomSliderControlExampleComponent??[]};export{n as default};

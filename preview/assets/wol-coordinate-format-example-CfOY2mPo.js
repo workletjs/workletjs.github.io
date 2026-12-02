@@ -1,0 +1,3 @@
+import{t as e}from"./demo-assets-DI64Crxp.js";import{t}from"./coordinate-format-example.component-WLfyHC3L.js";var n={component:t,descriptionHtml:`<p>Transforms the given <a href="https://openlayers.org/en/latest/apidoc/module-ol_coordinate.html">Coordinate</a>
+to a string using the given string template. The strings <code>{x}</code> and <code>{y}</code> in the template will be
+replaced with the first and second coordinate values respectively.</p>`,sources:e.WolCoordinateFormatExampleComponent??[]};export{n as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./zoom-control-example.component-DLEKFwNT.js";var n={component:t,descriptionHtml:`<p>This example shows how to add a zoom control to a map.</p>`,sources:e.WolZoomControlExampleComponent??[]};export{n as default};

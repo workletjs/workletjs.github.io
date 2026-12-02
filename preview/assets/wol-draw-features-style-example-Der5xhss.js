@@ -1,0 +1,3 @@
+import{t as e}from"./demo-assets-BO3U-wZL.js";import{t}from"./draw-features-style-example.component-C_dUtazu.js";var n={component:t,descriptionHtml:`<p>The <a href="components/interactions/draw">Draw</a> interaction component in this example uses a custom drawing
+style. Select a geometry type from the dropdown above to start drawing. To finish drawing, click the
+last point. To activate freehand drawing for lines, polygons, and circles, hold the <code>Shift</code> key.</p>`,sources:e.WolDrawFeaturesStyleExampleComponent??[]};export{n as default};

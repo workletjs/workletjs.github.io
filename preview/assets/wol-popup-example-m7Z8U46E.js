@@ -1,0 +1,4 @@
+import{t as e}from"./demo-assets-CJ5thyC8.js";import{t}from"./popup-example.component-COIGjPaK.js";var n={component:t,descriptionHtml:`<p>Click on the map to get a popup. The popup is composed of a few basic elements: a container, a close
+button, and a place for the content. To anchor the popup to the map, an <code>Overlay</code> is created with
+the popup container. A listener is registered for the map&#39;s <code>click</code> event to display the popup, and
+another listener is set as the <code>click</code> handler for the close button to hide the popup.</p>`,sources:e.WolPopupExampleComponent??[]};export{n as default};

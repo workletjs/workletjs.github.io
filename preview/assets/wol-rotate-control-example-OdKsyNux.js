@@ -1,0 +1,1 @@
+import{n as e,t}from"./rotate-control-example.component-p6nU4qAn.js";var n={component:t,descriptionHtml:`<p>This example demonstrates how to use the <code>Rotate</code> control component.</p>`,sources:e.WolRotateControlExampleComponent??[]};export{n as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./mouse-position-control-example.component-DEsgwBAA.js";var n={component:t,descriptionHtml:`<p>Example of a mouse position control, outside the map.</p>`,sources:e.WolMousePositionControlExampleComponent??[]};export{n as default};

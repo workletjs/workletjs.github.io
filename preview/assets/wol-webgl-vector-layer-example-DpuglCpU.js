@@ -1,0 +1,2 @@
+import{n as e,t}from"./webgl-vector-layer-example.component-WoMlj2cc.js";var n={component:t,descriptionHtml:`<p>This example uses the WebGLVectorLayer component to render a large ecoregion vector dataset loaded
+from a GeoJSON file.</p>`,sources:e.WolWebGLVectorLayerExampleComponent??[]};export{n as default};

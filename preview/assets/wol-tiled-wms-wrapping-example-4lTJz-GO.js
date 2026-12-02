@@ -1,0 +1,2 @@
+import{r as e}from"./tile-wms-BAcu4wjX.js";import{t}from"./tiled-wms-wrapping-example.component-JTDMn66u.js";var n={component:t,descriptionHtml:`<p>By default, WMS tiles are reused across the 180° meridian. This behavior can be disabled by setting
+the <code>wolWrapX</code> property to <code>false</code>.</p>`,sources:e.WolTiledWMSWrappingExampleComponent??[]};export{n as default};

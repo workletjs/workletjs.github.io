@@ -1,0 +1,2 @@
+import{t as e}from"./sentinel-hub-date-picker-example.component-BeQjnq7T.js";import{r as t}from"./sentinel-hub-BqqNxnRZ.js";var n={component:e,descriptionHtml:`<p>This example renders tiles from Sentinel Hub based on imagery in a user-selected date range.
+Changing the date picker to update <code>wolData</code> property with time range.</p>`,sources:t.WolSentinelHubDatePickerExampleComponent??[]};export{n as default};

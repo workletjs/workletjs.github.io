@@ -1,0 +1,3 @@
+import{n as e,t}from"./drag-and-drop-interaction-example.component-Btt12zsm.js";var n={component:t,descriptionHtml:`<p>Example of using the <code>drag-and-drop</code> interaction. Drag and drop <code>GPX</code>, <code>GeoJSON</code>, <code>IGC</code>, <code>KML</code>, or
+<code>TopoJSON</code> files on to the map. There is no projection transform support, so this will only work
+with data in <code>EPSG:4326</code> and <code>EPSG:3857</code>.</p>`,sources:e.WolDragAndDropInteractionExampleComponent??[]};export{n as default};

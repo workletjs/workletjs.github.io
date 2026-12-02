@@ -1,0 +1,1 @@
+import{n as e,t}from"./wmts-source-example.component-BsD0_Cg1.js";var n={component:t,descriptionHtml:`<p>This example shows how to manually create the configuration for accessing a WMTS.</p>`,sources:e.WolWMTSSourceExampleComponent??[]};export{n as default};

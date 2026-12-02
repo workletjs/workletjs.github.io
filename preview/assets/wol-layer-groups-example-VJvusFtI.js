@@ -1,0 +1,1 @@
+import{n as e,t}from"./layer-groups.component-BK2mkD-v.js";var n={component:t,descriptionHtml:`<p>Example of a map with layer group.</p>`,sources:e.WolLayerGroupsExampleComponent??[]};export{n as default};

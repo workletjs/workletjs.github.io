@@ -1,0 +1,2 @@
+import{r as e}from"./tile-wms-BAcu4wjX.js";import{t}from"./wms-time-example.component-DiZthC2U.js";var n={component:t,descriptionHtml:`<p>Demonstrates smooth reloading of layers when changing the time dimension continuously. Data shown:
+IEM generated CONUS composite of NWS NEXRAD WSR-88D level III base reflectivity.</p>`,sources:e.WolWMSTimeExampleComponent??[]};export{n as default};

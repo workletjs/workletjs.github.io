@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-DI64Crxp.js";import{t}from"./coordinate-add-example.component-Cjx4p41y.js";var n={component:t,descriptionHtml:`<p>Add <code>delta</code> to <code>coordinate</code>. <code>coordinate</code> is modified in place and returned by the function.</p>
+<p><strong>Example</strong>:</p>`,sources:e.WolCoordinateAddExampleComponent??[]};export{n as default};

@@ -1,0 +1,1 @@
+import{n as e,t}from"./mapguide-untiled-example.component-DSbS0kZ2.js";var n={component:t,descriptionHtml:`<p>Example of a untiled MapGuide map.</p>`,sources:e.WolMapGuideUntiledExampleComponent??[]};export{n as default};

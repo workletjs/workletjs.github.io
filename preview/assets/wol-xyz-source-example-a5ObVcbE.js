@@ -1,0 +1,2 @@
+import{n as e,t}from"./xyz-source-example.component-D12UGkfT.js";var n={component:t,descriptionHtml:`<p>The XYZ source component is used for tile data that is accessed through URLs that include a zoom
+level and tile grid x/y coordinates.</p>`,sources:e.WolXYZSourceExampleComponent??[]};export{n as default};

@@ -1,0 +1,3 @@
+import{n as e,t}from"./keyboard-zoom-interaction-example.component-zg-lJ7H3.js";var n={component:t,descriptionHtml:`<p>This example shows how to use the <code>+</code> and <code>-</code> keys can be used to zoom in and out the map with the
+<code>KeyboardZoom</code> interaction component.</p>
+<p>The <code>KeyboardZoom</code> interaction component is only activated when the <code>wol-map</code> element is focused.</p>`,sources:e.WolKeyboardZoomInteractionExampleComponent??[]};export{n as default};

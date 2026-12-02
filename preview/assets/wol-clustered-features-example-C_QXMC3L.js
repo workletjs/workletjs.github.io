@@ -1,0 +1,1 @@
+import{n as e,t}from"./clustered-features-example.component-t2G6ol7Y.js";var n={component:t,descriptionHtml:`<p>This example shows how to do clustering on point features.</p>`,sources:e.WolClusteredFeaturesExampleComponent??[]};export{n as default};

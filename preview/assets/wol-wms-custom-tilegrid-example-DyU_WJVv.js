@@ -1,0 +1,1 @@
+import{r as e}from"./tile-wms-BAcu4wjX.js";import{t}from"./wms-custom-tilegrid-example.component-DDpgB1sw.js";var n={component:t,descriptionHtml:`<p>WMS can serve arbitrary tile sizes. This example uses a custom tile grid with non-square tiles.</p>`,sources:e.WolWMSCustomTileGridExampleComponent??[]};export{n as default};

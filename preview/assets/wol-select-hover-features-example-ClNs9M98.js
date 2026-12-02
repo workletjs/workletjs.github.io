@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-ZjrpjYum.js";import{t}from"./select-hover-features-example.component-DaF4eWCj.js";var n={component:t,descriptionHtml:`<p>In this example, the Select interaction reacts to the pointermove event for selection</p>`,sources:e.WolSelectHoverFeaturesExampleComponent??[]};export{n as default};

@@ -1,0 +1,2 @@
+import{o as e}from"./geotiff-CYJDCzHT.js";import{t}from"./geotiff-with-overviews-example.component-DlOFuXdc.js";var n={component:t,descriptionHtml:`<p>In some cases, a GeoTIFF may have external overviews. This example uses the <code>overviews</code> property to
+provide URL for a file containing external overviews.</p>`,sources:e.WolGeoTIFFWithOverviewsExampleComponent??[]};export{n as default};

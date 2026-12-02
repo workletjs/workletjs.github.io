@@ -1,0 +1,3 @@
+import{r as e}from"./fullscreen-DyugjVoQ.js";import{t}from"./full-screen-control-example.component-Bo9gj2nK.js";var n={component:t,descriptionHtml:`<p>Click the control in the top right corner to go full screen. Click it again to exit full screen.</p>
+<p>If there is no button on the map, your browser does not support the
+<a href="https://caniuse.com/fullscreen">Full Screen API</a>.</p>`,sources:e.WolFullScreenControlExampleComponent??[]};export{n as default};

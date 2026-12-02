@@ -1,0 +1,2 @@
+import{n as e,t}from"./static-image-example.component-OsQc_SUi.js";var n={component:t,descriptionHtml:`<p>This example uses a <a href="https://xkcd.com/256/">static image</a> as a layer source. The map view is
+configured with a custom projection that translates image coordinates directly into map coordinates.</p>`,sources:e.WolStaticImageExampleComponent??[]};export{n as default};

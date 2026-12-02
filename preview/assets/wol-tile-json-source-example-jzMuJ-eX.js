@@ -1,0 +1,1 @@
+import{n as e,t}from"./tile-json-source.component-DBB6gIl2.js";var n={component:t,descriptionHtml:`<p>Example of a TileJSON layer.</p>`,sources:e.WolTileJSONSourceExampleComponent??[]};export{n as default};

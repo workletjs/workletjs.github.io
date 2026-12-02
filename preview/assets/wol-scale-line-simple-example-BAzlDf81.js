@@ -1,0 +1,1 @@
+import{n as e,t}from"./scale-line-simple-example.component-BKVDbxup.js";var n={component:t,descriptionHtml:`<p>Example of a scale line control.</p>`,sources:e.WolScaleLineSimpleExampleComponent??[]};export{n as default};

@@ -1,0 +1,3 @@
+import{n as e,t}from"./bing-maps-example.component-Dnzjh4uk.js";var n={component:t,descriptionHtml:`<p>When the Bing Maps tile service doesn&#39;t have tiles for a given resolution and region it returns
+placeholder tiles by default for <code>Aerial</code> and <code>OrdnanceSurvey</code> styles. Set <code>wolPlaceholderTiles</code> to
+<code>false</code> before creating the source to suppress those placeholders.</p>`,sources:e.WolBingMapsExampleComponent??[]};export{n as default};

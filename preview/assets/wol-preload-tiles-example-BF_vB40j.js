@@ -1,0 +1,2 @@
+import{n as e,t}from"./preload-tiles-example.component-wCSx-4wm.js";var n={component:t,descriptionHtml:`<p>The map on the top preloads low resolution tiles. The map on the bottom does not use any preloading.
+Try zooming out and panning to see the difference.</p>`,sources:e.WolPreloadTilesExampleComponent??[]};export{n as default};

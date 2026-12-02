@@ -1,0 +1,1 @@
+import{n as e,t}from"./cartodb-source-example.component-Daj6XCt_.js";var n={component:t,descriptionHtml:`<p>A simple example with an anonymous cartodb map.</p>`,sources:e.WolCartoDBSourceExampleComponent??[]};export{n as default};

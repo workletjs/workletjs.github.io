@@ -1,0 +1,3 @@
+import{n as e,t}from"./overview-map-control-example.component-DJe-Ruf4.js";var n={component:t,descriptionHtml:`<p>This example demonstrates the use of the OverviewMap control. Both the main map and the overview map
+are configured with layers using the same source. Please note that explicitly configuring layers for
+the overview map is mandatory.</p>`,sources:e.WolOverviewMapControlExampleComponent??[]};export{n as default};

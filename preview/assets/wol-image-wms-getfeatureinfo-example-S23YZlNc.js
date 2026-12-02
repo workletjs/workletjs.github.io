@@ -1,0 +1,3 @@
+import{r as e}from"./image-wms-B3MBMv9C.js";import{t}from"./image-wms-getfeatureinfo-example.component-C2GaNpSj.js";var n={component:t,descriptionHtml:`<p>This example shows how to trigger WMS GetFeatureInfo requests on click for a WMS image layer.
+Additionally <code>layer.getData(pixel)</code> is used to change the mouse pointer when hovering a
+non-transparent pixel on the map.</p>`,sources:e.WolImageWMSGetFeatureInfoExampleComponent??[]};export{n as default};

@@ -1,0 +1,2 @@
+import{o as e}from"./geotiff-CYJDCzHT.js";import{t}from"./cog-blob-example.component-D3kyGENJ.js";var n={component:t,descriptionHtml:`<p>Tiled data from a Cloud Optimized GeoTIFF (COG) can be rendered as a layer. In this example, a
+single 3-band GeoTIFF is used to render RGB data from a Blob.</p>`,sources:e.WolCOGBlobExampleComponent??[]};export{n as default};

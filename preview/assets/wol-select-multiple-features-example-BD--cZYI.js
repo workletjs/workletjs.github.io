@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-ZjrpjYum.js";import{t}from"./select-multiple-features-example.component-BpoFYcDe.js";var n={component:t,descriptionHtml:`<p>In this example, a listener is registered on the map&#39;s <code>singleclick</code> event to add and remove
+features from an array.</p>`,sources:e.WolSelectMultipleFeaturesExampleComponent??[]};export{n as default};

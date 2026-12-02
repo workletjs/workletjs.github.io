@@ -1,0 +1,1 @@
+import{n as e,t}from"./double-click-zoom-interaction-example.component-B-H-y2LY.js";var n={component:t,descriptionHtml:`<p>A single interaction to zoom in/out by double-clicking.</p>`,sources:e.WolDoubleClickZoomExampleComponent??[]};export{n as default};

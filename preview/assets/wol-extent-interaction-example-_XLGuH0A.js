@@ -1,0 +1,3 @@
+import{n as e,t}from"./extent-interaction-example.component-DieC3EIG.js";var n={component:t,descriptionHtml:`<p>This example shows how to use an <code>Extent</code> interaction component to draw a modifiable extent.</p>
+<p>Use <code>Shift+Drag</code> to draw an extent. <code>Shift+Drag</code> on the corners or edges of the extent to resize it.
+<code>Shift+Click</code> off the extent to remove it.</p>`,sources:e.WolExtentInteractionExampleComponent??[]};export{n as default};

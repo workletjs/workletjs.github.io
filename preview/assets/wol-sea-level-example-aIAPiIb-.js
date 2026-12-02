@@ -1,0 +1,3 @@
+import{n as e,t}from"./sea-level-example.component-CXro0WNI.js";var n={component:t,descriptionHtml:`<p>This example uses a <code>Raster</code> source component with
+<a href="https://documentation.maptiler.com/hc/en-us/articles/4405444055313-RGB-Terrain-by-MapTiler">MapTiler Terrain-RGB tiles</a>
+to &quot;flood&quot; areas below the elevation shown on the sea level slider.</p>`,sources:e.WolSeaLevelExampleComponent??[]};export{n as default};

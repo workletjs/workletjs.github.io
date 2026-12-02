@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-CJM3h0ku.js";import{t}from"./image-tile-xyz-esri-example.component-dAHm2hba.js";var n={component:t,descriptionHtml:`<p>This example loads ArcGIS REST tiles by supplying a URL template to <code>wolUrl</code>.</p>`,sources:e.WolImageTileXYZEsriExampleComponent??[]};export{n as default};

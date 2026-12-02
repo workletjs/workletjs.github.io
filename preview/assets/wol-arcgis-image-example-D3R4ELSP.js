@@ -1,0 +1,2 @@
+import{n as e,t}from"./arcgis-image-example.component-C2AWGsAy.js";var n={component:t,descriptionHtml:`<p>This example shows how to use a dynamic ArcGIS REST MapService. This source type supports Map and
+Image Services. For dyamic ArcGIS services.</p>`,sources:e.WolArcGISImageExampleComponent??[]};export{n as default};

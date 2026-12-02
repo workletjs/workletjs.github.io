@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-ex3FKyAz.js";import{t}from"./stadia-maps-source-stamen-tile-layer-composition-example.component-i4MZRwVU.js";var n={component:t,descriptionHtml:`<p>Two layer groups are composed: the watercolor base layer with the terrain labels from Stamen.</p>`,sources:e.WolStadiaMapsSourceStamenTileLayerCompositionExampleComponent??[]};export{n as default};

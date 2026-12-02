@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-CJM3h0ku.js";import{t}from"./image-tile-xyz-retina-example.component-BcanqhCm.js";var n={component:t,descriptionHtml:`<p>The default tile size is 256 by 256 pixels. This example requests 512-by-512-pixel images and
+renders them at 256 by 256 pixels.</p>`,sources:e.WolImageTileXYZRetinaExampleComponent??[]};export{n as default};

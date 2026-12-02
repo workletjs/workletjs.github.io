@@ -1,0 +1,3 @@
+import{n as e,t}from"./keyboard-pan-interaction-example.component-lhnQ0DJ1.js";var n={component:t,descriptionHtml:`<p>This example shows how to use the arrow keys to pan the map with the <code>KeyboardPan</code> interaction
+component.</p>
+<p>The <code>KeyboardPan</code> interaction component is only activated when the <code>wol-map</code> element is focused.</p>`,sources:e.WolKeyboardPanInteractionExampleComponent??[]};export{n as default};
