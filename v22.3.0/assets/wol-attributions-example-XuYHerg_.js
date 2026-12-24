@@ -1,0 +1,2 @@
+import{r as e}from"./attribution-OTsob2J2.js";import{t}from"./attributions-example.component-CrrN40s5.js";var n={component:t,descriptionHtml:`<p>When the map gets too small because of a resize, the attribution will be collapsed. This is because
+the <code>wolCollapsible</code> property is set to true if the width of the map gets smaller than 600 pixels.</p>`,sources:e.WolAttributionsExampleComponent??[]};export{n as default};

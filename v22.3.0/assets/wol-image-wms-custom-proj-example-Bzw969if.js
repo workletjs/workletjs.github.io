@@ -1,0 +1,2 @@
+import{r as e}from"./image-wms-a-wUgHbe.js";import{t}from"./image-wms-custom-proj-example.component-CalDjZmt.js";var n={component:t,descriptionHtml:`<p>With <a href="http://proj4js.org/">Proj4js</a> integration, OpenLayers can transform coordinates between
+arbitrary projections.</p>`,sources:e.WolImageWMSCustomProjExampleComponent??[]};export{n as default};

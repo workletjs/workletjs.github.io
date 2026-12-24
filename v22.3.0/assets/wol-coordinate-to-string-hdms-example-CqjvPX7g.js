@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-DI64Crxp.js";import{t}from"./coordinate-to-string-hdms-example.component-v0Jp8xtg.js";var n={component:t,descriptionHtml:`<p>Format a geographic coordinate with the hemisphere, degrees, minutes, and seconds.</p>`,sources:e.WolCoordinateToStringHDMSExampleComponent??[]};export{n as default};

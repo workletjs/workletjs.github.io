@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-BrkTMThl.js";import{t}from"./heatmap-earthquakes-example.component-eG-7_4lI.js";var n={component:t,descriptionHtml:`<p>This example parses a KML file and renders the features as a
+<a href="components/layers/heatmap-layer">Heatmap</a> layer.</p>`,sources:e.WolHeatmapEarthquakesExampleComponent??[]};export{n as default};

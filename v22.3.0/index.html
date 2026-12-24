@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head><script data-ng-doc-theme-restore>// Restores the reader's theme before the application starts. An empty stored id is the light
+// theme: it removes a `data-theme` that index.html sets by default.
+const themeId = localStorage.getItem('ng-doc-theme-id');
+
+if (themeId !== null) {
+  const documentElement = document.documentElement;
+
+  if (themeId) {
+    documentElement.setAttribute('data-theme', themeId);
+  } else {
+    documentElement.removeAttribute('data-theme');
+  }
+}
+</script>
+    <meta charset="utf-8" />
+    <title>Workletjs - Angular Map Component Library</title>
+    <meta
+      name="description"
+      content="A modern map component library built with Angular and OpenLayers."
+    />
+    <meta
+      name="keywords"
+      content="Angular, OpenLayers, Maps, GIS, Components, Library, Workletjs, ngx-openlayers"
+    />
+    <base href="/v22.3.0/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="author" href="https://github.com/Jonnytoshen" />
+    <link href="favicons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
+    <link href="favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+    <link href="favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+    <link href="favicons/site.webmanifest" rel="manifest" />
+    <link href="favicons/favicon.ico" rel="shortcut icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script type="module" crossorigin src="/v22.3.0/assets/index-CJYi4voM.js"></script>
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/rolldown-runtime-C0FnF6B9.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_debug_node-chunk-PklpZaxa.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/core-BknD2leg.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ReplaySubject-D_4rRbRx.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/from-n8e1gEMI.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/mergeMap-DO8GDwz-.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/startWith-CQdhno-g.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_number-property-chunk-8UgL1_wg.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/filter-DHLO_3Pr.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_platform_location-chunk-Ay6KsaZT.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_location-chunk-DuBqaMT9.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/distinctUntilChanged-CJ3Lz-fQ.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/takeUntil-onr6T_Vf.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/common-Qjes_VgE.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_element-chunk-CUA-gAtl.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/bidi-BDMm93jr.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_id-generator-chunk-6Q1uLM9O.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_dom-portal-outlet-chunk-BgW0ju8D.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_overlay-module-chunk-02sdxM2Q.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/createObject-Cjmg8s3e.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/tap-DduDOkCA.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/finalize-6RxbzEpO.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/platform-browser-C0qGeLSK.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_router-chunk-ByPsnZC8.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/forms-H43li-Y5.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/debounceTime-_PlCv034.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/extract-value-xKLmxZzt.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/rxjs-interop-DZJv3-kV.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc-ui-kit-services-overlay-Bq6R3Kpx.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc-ui-kit-directives-tooltip-DIU5nXhZ.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_common_module-chunk-DsSW_Fob.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_module-chunk-Dx2zQKyo.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/_router_module-chunk-BYxuR8U-.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/preload-helper-CIjoiggu.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc-app-processors-page-processor-Dl2tJrmn.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-BuMeDbww.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-DBpMPs7V.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-Sk2Pl6It.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-dUUj2Niz.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-CDuQlJi2.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-ByMSGBz8.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-BSdwF3wI.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-DYii-RXN.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-DeL_Bmvm.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-Nsp47Txr.js">
+    <link rel="modulepreload" crossorigin href="/v22.3.0/assets/ng-doc.category-B_W7VBSc.js">
+    <link rel="stylesheet" crossorigin href="/v22.3.0/assets/index-DZ06ADIt.css">
+  </head>
+  <body>
+    <wol-docs-root></wol-docs-root>
+  </body>
+</html>

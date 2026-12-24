@@ -1,0 +1,1 @@
+import{n as e,t}from"./mouse-wheel-zoom-interaction-example.component-Cg_SANWC.js";var n={component:t,descriptionHtml:`<p>This example shows how to zoom the map by scrolling the mouse wheel.</p>`,sources:e.WolMouseWheelZoomInteractionExampleComponent??[]};export{n as default};

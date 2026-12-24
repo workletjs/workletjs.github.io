@@ -1,0 +1,56 @@
+import{Ct as e,Dt as t,Gn as n,Kn as r,Mn as i,Pn as a,d as o,fr as s,ht as c,qn as l,wt as u}from"./_debug_node-chunk-PklpZaxa.js";import{n as d,o as f,r as p,t as m}from"./_element-chunk-CUA-gAtl.js";function h(e){return e.buttons===0||e.detail===0}function g(e){let t=e.touches&&e.touches[0]||e.changedTouches&&e.changedTouches[0];return!!t&&t.identifier===-1&&(t.radiusX==null||t.radiusX===1)&&(t.radiusY==null||t.radiusY===1)}var _;function v(){if(_==null&&typeof window<`u`)try{window.addEventListener(`test`,null,Object.defineProperty({},"passive",{get:()=>_=!0}))}finally{_||=!1}return _}function y(e){return v()?e:!!e.capture}var b=new Set,x,S=(()=>{class e{_platform=s(f);_nonce=s(a,{optional:!0});_matchMedia;constructor(){this._matchMedia=this._platform.isBrowser&&window.matchMedia?window.matchMedia.bind(window):w}matchMedia(e){return(this._platform.WEBKIT||this._platform.BLINK)&&C(e,this._nonce),this._matchMedia(e)}static ɵfac=function(t){return new(t||e)};static ɵprov=t({token:e,factory:e.ɵfac})}return e})();function C(e,t){if(!b.has(e))try{x||(x=document.createElement(`style`),t&&x.setAttribute(`nonce`,t),x.setAttribute(`type`,`text/css`),document.head.appendChild(x)),x.sheet&&(x.sheet.insertRule(`@media ${e.replace(/[{}]/g,``)} {body{ }}`,0),b.add(e))}catch(e){console.error(e)}}function w(e){return{matches:e===`all`||e===``,media:e,addListener:()=>{},removeListener:()=>{}}}var T=new n(`MATERIAL_ANIMATIONS`),E=null;function D(){return s(T,{optional:!0})?.animationsDisabled||s(i,{optional:!0})===`NoopAnimations`?`di-disabled`:(E??=s(S).matchMedia(`(prefers-reduced-motion)`).matches,E?`reduced-motion`:`enabled`)}function O(){return D()!==`enabled`}var k=(function(e){return e[e.FADING_IN=0]=`FADING_IN`,e[e.VISIBLE=1]=`VISIBLE`,e[e.FADING_OUT=2]=`FADING_OUT`,e[e.HIDDEN=3]=`HIDDEN`,e})(k||{}),A=class{_renderer;element;config;_animationForciblyDisabledThroughCss;state=k.HIDDEN;constructor(e,t,n,r=!1){this._renderer=e,this.element=t,this.config=n,this._animationForciblyDisabledThroughCss=r}fadeOut(){this._renderer.fadeOutRipple(this)}},j=y({passive:!0,capture:!0}),M=class{_events=new Map;addHandler(e,t,n,r){let i=this._events.get(t);if(i){let e=i.get(n);e?e.add(r):i.set(n,new Set([r]))}else this._events.set(t,new Map([[n,new Set([r])]])),e.runOutsideAngular(()=>{document.addEventListener(t,this._delegateEventHandler,j)})}removeHandler(e,t,n){let r=this._events.get(e);if(!r)return;let i=r.get(t);i&&(i.delete(n),i.size===0&&r.delete(t),r.size===0&&(this._events.delete(e),document.removeEventListener(e,this._delegateEventHandler,j)))}_delegateEventHandler=e=>{let t=p(e);t&&this._events.get(e.type)?.forEach((n,r)=>{(r===t||r.contains(t))&&n.forEach(t=>t.handleEvent(e))})}},N={enterDuration:225,exitDuration:150},P=800,F=y({passive:!0,capture:!0}),I=[`mousedown`,`touchstart`],L=[`mouseup`,`mouseleave`,`touchend`,`touchcancel`],R=(()=>{class t{static ɵfac=function(e){return new(e||t)};static ɵcmp=e({type:t,selectors:[[`ng-component`]],hostAttrs:[`mat-ripple-style-loader`,``],decls:0,vars:0,template:function(e,t){},styles:[`.mat-ripple {
+  overflow: hidden;
+  position: relative;
+}
+.mat-ripple:not(:empty) {
+  transform: translateZ(0);
+}
+
+.mat-ripple.mat-ripple-unbounded {
+  overflow: visible;
+}
+
+.mat-ripple-element {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  transition: opacity, transform 0ms cubic-bezier(0, 0, 0.2, 1);
+  transform: scale3d(0, 0, 0);
+  background-color: var(--%NS%mat-ripple-color, color-mix(in srgb, var(--%NS%mat-sys-on-surface) 10%, transparent));
+}
+@media (forced-colors: active) {
+  .mat-ripple-element {
+    display: none;
+  }
+}
+.cdk-drag-preview .mat-ripple-element, .cdk-drag-placeholder .mat-ripple-element {
+  display: none;
+}
+`],encapsulation:2})}return t})(),z=class e{_target;_ngZone;_platform;_containerElement;_triggerElement=null;_isPointerDown=!1;_activeRipples=new Map;_mostRecentTransientRipple=null;_lastTouchStartEvent;_pointerUpEventsRegistered=!1;_containerRect=null;static _eventManager=new M;constructor(e,t,n,r,i){this._target=e,this._ngZone=t,this._platform=r,r.isBrowser&&(this._containerElement=m(n)),i&&i.get(d).load(R)}fadeInRipple(e,t,n={}){let r=this._containerRect=this._containerRect||this._containerElement.getBoundingClientRect(),i={...N,...n.animation};n.centered&&(e=r.left+r.width/2,t=r.top+r.height/2);let a=n.radius||B(e,t,r),o=e-r.left,s=t-r.top,c=i.enterDuration,l=document.createElement(`div`);l.classList.add(`mat-ripple-element`),l.style.left=`${o-a}px`,l.style.top=`${s-a}px`,l.style.height=`${a*2}px`,l.style.width=`${a*2}px`,n.color!=null&&(l.style.backgroundColor=n.color),l.style.transitionDuration=`${c}ms`,this._containerElement.appendChild(l);let u=window.getComputedStyle(l),d=u.transitionProperty,f=u.transitionDuration,p=d===`none`||f===`0s`||f===`0s, 0s`||r.width===0&&r.height===0,m=new A(this,l,n,p);l.style.transform=`scale3d(1, 1, 1)`,m.state=k.FADING_IN,n.persistent||(this._mostRecentTransientRipple=m);let h=null;return!p&&(c||i.exitDuration)&&this._ngZone.runOutsideAngular(()=>{let e=()=>{h&&(h.fallbackTimer=null),clearTimeout(n),this._finishRippleTransition(m)},t=()=>this._destroyRipple(m),n=setTimeout(t,c+100);l.addEventListener(`transitionend`,e),l.addEventListener(`transitioncancel`,t),h={onTransitionEnd:e,onTransitionCancel:t,fallbackTimer:n}}),this._activeRipples.set(m,h),(p||!c)&&this._finishRippleTransition(m),m}fadeOutRipple(e){if(e.state===k.FADING_OUT||e.state===k.HIDDEN)return;let t=e.element,n={...N,...e.config.animation};t.style.transitionDuration=`${n.exitDuration}ms`,t.style.opacity=`0`,e.state=k.FADING_OUT,(e._animationForciblyDisabledThroughCss||!n.exitDuration)&&this._finishRippleTransition(e)}fadeOutAll(){this._getActiveRipples().forEach(e=>e.fadeOut())}fadeOutAllNonPersistent(){this._getActiveRipples().forEach(e=>{e.config.persistent||e.fadeOut()})}setupTriggerEvents(t){let n=m(t);this._platform.isBrowser&&n&&n!==this._triggerElement&&(this._removeTriggerEvents(),this._triggerElement=n,I.forEach(t=>{e._eventManager.addHandler(this._ngZone,t,n,this)}))}handleEvent(e){e.type===`mousedown`?this._onMousedown(e):e.type===`touchstart`?this._onTouchStart(e):this._onPointerUp(),this._pointerUpEventsRegistered||=(this._ngZone.runOutsideAngular(()=>{L.forEach(e=>{this._triggerElement.addEventListener(e,this,F)})}),!0)}_finishRippleTransition(e){e.state===k.FADING_IN?this._startFadeOutTransition(e):e.state===k.FADING_OUT&&this._destroyRipple(e)}_startFadeOutTransition(e){let t=e===this._mostRecentTransientRipple,{persistent:n}=e.config;e.state=k.VISIBLE,!n&&(!t||!this._isPointerDown)&&e.fadeOut()}_destroyRipple(e){let t=this._activeRipples.get(e)??null;this._activeRipples.delete(e),this._activeRipples.size||(this._containerRect=null),e===this._mostRecentTransientRipple&&(this._mostRecentTransientRipple=null),e.state=k.HIDDEN,t!==null&&(e.element.removeEventListener(`transitionend`,t.onTransitionEnd),e.element.removeEventListener(`transitioncancel`,t.onTransitionCancel),t.fallbackTimer!==null&&clearTimeout(t.fallbackTimer)),e.element.remove()}_onMousedown(e){let t=h(e),n=this._lastTouchStartEvent&&Date.now()<this._lastTouchStartEvent+P;!this._target.rippleDisabled&&!t&&!n&&(this._isPointerDown=!0,this.fadeInRipple(e.clientX,e.clientY,this._target.rippleConfig))}_onTouchStart(e){if(!this._target.rippleDisabled&&!g(e)){this._lastTouchStartEvent=Date.now(),this._isPointerDown=!0;let t=e.changedTouches;if(t)for(let e=0;e<t.length;e++)this.fadeInRipple(t[e].clientX,t[e].clientY,this._target.rippleConfig)}}_onPointerUp(){this._isPointerDown&&(this._isPointerDown=!1,this._getActiveRipples().forEach(e=>{let t=e.state===k.VISIBLE||e.config.terminateOnPointerUp&&e.state===k.FADING_IN;!e.config.persistent&&t&&e.fadeOut()}))}_getActiveRipples(){return Array.from(this._activeRipples.keys())}_removeTriggerEvents(){let t=this._triggerElement;t&&(I.forEach(n=>e._eventManager.removeHandler(n,t,this)),this._pointerUpEventsRegistered&&=(L.forEach(e=>t.removeEventListener(e,this,F)),!1))}};function B(e,t,n){let r=Math.max(Math.abs(e-n.left),Math.abs(e-n.right)),i=Math.max(Math.abs(t-n.top),Math.abs(t-n.bottom));return Math.sqrt(r*r+i*i)}var V=new n(`mat-ripple-global-options`),H=(()=>{class e{_elementRef=s(o);_animationsDisabled=O();color;unbounded=!1;centered=!1;radius=0;animation;get disabled(){return this._disabled}set disabled(e){e&&this.fadeOutAllNonPersistent(),this._disabled=e,this._setupTriggerEventsIfEnabled()}_disabled=!1;get trigger(){return this._trigger||this._elementRef.nativeElement}set trigger(e){this._trigger=e,this._setupTriggerEventsIfEnabled()}_trigger;_rippleRenderer;_globalOptions;_isInitialized=!1;constructor(){let e=s(l),t=s(f),n=s(V,{optional:!0}),i=s(r);this._globalOptions=n||{},this._rippleRenderer=new z(this,e,this._elementRef,t,i)}ngOnInit(){this._isInitialized=!0,this._setupTriggerEventsIfEnabled()}ngOnDestroy(){this._rippleRenderer._removeTriggerEvents()}fadeOutAll(){this._rippleRenderer.fadeOutAll()}fadeOutAllNonPersistent(){this._rippleRenderer.fadeOutAllNonPersistent()}get rippleConfig(){return{centered:this.centered,radius:this.radius,color:this.color,animation:{...this._globalOptions.animation,...this._animationsDisabled?{enterDuration:0,exitDuration:0}:{},...this.animation},terminateOnPointerUp:this._globalOptions.terminateOnPointerUp}}get rippleDisabled(){return this.disabled||!!this._globalOptions.disabled}_setupTriggerEventsIfEnabled(){!this.disabled&&this._isInitialized&&this._rippleRenderer.setupTriggerEvents(this.trigger)}launch(e,t=0,n){return typeof e==`number`?this._rippleRenderer.fadeInRipple(e,t,{...this.rippleConfig,...n}):this._rippleRenderer.fadeInRipple(0,0,{...this.rippleConfig,...e})}static ɵfac=function(t){return new(t||e)};static ɵdir=u({type:e,selectors:[[``,`mat-ripple`,``],[``,`matRipple`,``]],hostAttrs:[1,`mat-ripple`],hostVars:2,hostBindings:function(e,t){e&2&&c(`mat-ripple-unbounded`,t.unbounded)},inputs:{color:[0,`matRippleColor`,`color`],unbounded:[0,`matRippleUnbounded`,`unbounded`],centered:[0,`matRippleCentered`,`centered`],radius:[0,`matRippleRadius`,`radius`],animation:[0,`matRippleAnimation`,`animation`],disabled:[0,`matRippleDisabled`,`disabled`],trigger:[0,`matRippleTrigger`,`trigger`]},exportAs:[`matRipple`]})}return e})(),U=(()=>{class t{static ɵfac=function(e){return new(e||t)};static ɵcmp=e({type:t,selectors:[[`structural-styles`]],decls:0,vars:0,template:function(e,t){},styles:[`.mat-focus-indicator {
+  position: relative;
+}
+.mat-focus-indicator::before {
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  position: absolute;
+  box-sizing: border-box;
+  pointer-events: none;
+  display: var(--%NS%mat-focus-indicator-display, none);
+  border-width: var(--%NS%mat-focus-indicator-border-width, 3px);
+  border-style: var(--%NS%mat-focus-indicator-border-style, solid);
+  border-color: var(--%NS%mat-focus-indicator-border-color, transparent);
+  border-radius: var(--%NS%mat-focus-indicator-border-radius, 4px);
+}
+.mat-focus-indicator:focus-visible::before {
+  content: "";
+}
+
+@media (forced-colors: active) {
+  html {
+    --%NS%mat-focus-indicator-display: block;
+    --%NS%mat-focus-indicator-fallback-border-style: none;
+  }
+}
+`],encapsulation:2})}return t})();export{k as a,S as c,g as d,z as i,y as l,V as n,N as o,H as r,O as s,U as t,h as u};
