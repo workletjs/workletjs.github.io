@@ -1,0 +1,2 @@
+import{t as e}from"./demo-assets-RvcMkqAR.js";import{t}from"./pmtiles-shaded-relief-example.component-7azQ_Gih.js";var n={component:t,descriptionHtml:`<p>This example shows a shaded relief rendering of elevation data from a
+<a href="https://github.com/protomaps/PMTiles">PMTiles</a> source.</p>`,sources:e.WolPMTilesShadedReliefExampleComponent??[]};export{n as default};

@@ -1,0 +1,2 @@
+import{r as e}from"./ogc-map-tile-Dskt1xeQ.js";import{t}from"./ogc-map-tiles-example.component-BQtM_bVw.js";var n={component:t,descriptionHtml:`<p>The <a href="https://ogcapi.ogc.org/tiles/">OGC API – Tiles</a> specification describes how a service can
+provide map tiles.</p>`,sources:e.WolOGCMapTilesExampleComponent??[]};export{n as default};

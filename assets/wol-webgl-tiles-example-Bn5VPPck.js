@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-CFyuxalq.js";import{t}from"./webgl-tiles-example.component-BJR7JprD.js";var n={component:t,descriptionHtml:`<p>This example uses WebGL to raster tiles on a map.</p>`,sources:e.WolWebGLTilesExampleComponent??[]};export{n as default};

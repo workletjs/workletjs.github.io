@@ -1,0 +1,2 @@
+import{o as e}from"./geotiff-BOZXXXQn.js";import{t}from"./cloud-optimized-geotiff-example.component-B66xu6a-.js";var n={component:t,descriptionHtml:`<p>Tiled data from a Cloud Optimized GeoTIFF (COG) can be rendered as a layer. In this example, a
+single 3-band GeoTIFF is used to render RGB data.</p>`,sources:e.WolCloudOptimizedGeoTIFFExampleComponent??[]};export{n as default};

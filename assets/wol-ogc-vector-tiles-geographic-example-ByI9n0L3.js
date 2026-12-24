@@ -1,0 +1,2 @@
+import{r as e}from"./ogc-vector-tile-B6WKcTWJ.js";import{t}from"./ogc-vector-tiles-geographic-example.component-CUF5bsLN.js";var n={component:t,descriptionHtml:`<p>The <a href="https://ogcapi.ogc.org/tiles/">OGC API – Tiles</a> specification describes how a service can
+provide vector tiles.</p>`,sources:e.WolOGCVectorTilesGeographicExampleComponent??[]};export{n as default};

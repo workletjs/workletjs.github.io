@@ -1,0 +1,1 @@
+import{r as e}from"./graticule-CuQ8_-BX.js";import{t}from"./graticule-layer-example.component-BnGsZjMr.js";var n={component:t,descriptionHtml:`<p>This example shows how to add a graticule layer to a map.</p>`,sources:e.WolGraticuleLayerExampleComponent??[]};export{n as default};

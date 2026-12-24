@@ -1,0 +1,2 @@
+import{n as e,t}from"./image-vector-layer-example.component-BrCb4LEw.js";var n={component:t,descriptionHtml:`<p>This example uses <code>VectorImageLayer</code> component for faster rendering during interaction and
+animations, at the cost of less accurate rendering.</p>`,sources:e.WolImageVectorLayerExampleComponent??[]};export{n as default};
