@@ -1,0 +1,1 @@
+import{r as e}from"./graticule-CuQ8_-BX.js";import{t}from"./sphere-mollweide-example.component-CVNk9ZV4.js";var n={component:t,descriptionHtml:`<p>Example of a Sphere Mollweide map with a Graticule layer.</p>`,sources:e.WolSphereMollweideExampleComponent??[]};export{n as default};

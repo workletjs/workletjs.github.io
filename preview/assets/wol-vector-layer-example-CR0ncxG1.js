@@ -1,0 +1,2 @@
+import{n as e,t}from"./vector-layer-example.component-B1TRL6Kv.js";var n={component:t,descriptionHtml:`<p>The countries are loaded from a GeoJSON file. Information about countries is shown on hover and
+click.</p>`,sources:e.WolVectorLayerExampleComponent??[]};export{n as default};

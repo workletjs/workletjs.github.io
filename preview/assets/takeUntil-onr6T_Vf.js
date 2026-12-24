@@ -1,0 +1,1 @@
+import{Hr as e,Ir as t,Pr as n}from"./_debug_node-chunk-PklpZaxa.js";import{r}from"./from-n8e1gEMI.js";function i(i){return t(function(t,a){r(i).subscribe(n(a,function(){return a.complete()},e)),!a.closed&&t.subscribe(a)})}export{i as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-ex3FKyAz.js";import{t}from"./stadia-maps-source-retina-tiles-example.component-DlY0brMQ.js";var n={component:t,descriptionHtml:`<p>Example showing the Alidade Smooth Dark theme from Stadia Maps, using the retina (HiDPI) tiles.</p>`,sources:e.WolStadiaMapsSourceRetinaTilesExampleComponent??[]};export{n as default};

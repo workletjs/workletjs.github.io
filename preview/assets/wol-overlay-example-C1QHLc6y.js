@@ -1,0 +1,1 @@
+import{t as e}from"./demo-assets-CJ5thyC8.js";import{t}from"./overlay-example.component-N1ILqb6x.js";var n={component:t,descriptionHtml:`<p>This is a simple example of the <code>Overlay</code> component.</p>`,sources:e.WolOverlayExampleComponent??[]};export{n as default};
